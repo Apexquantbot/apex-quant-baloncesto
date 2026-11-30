@@ -1,7 +1,7 @@
 {
   "version_bot": "1.3",
-  "ultima_actualizacion": "01:15",
-  "ultima_actualizacion_utc": "2026-11-30T00:15:41Z",
+  "ultima_actualizacion": "01:30",
+  "ultima_actualizacion_utc": "2026-11-30T00:30:54Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W49",
   "lunes_semana": "2026-11-30",
@@ -36,12 +36,12 @@
       "hora_utc": "2026-11-29T23:00:00Z",
       "utcDate": "2026-11-29T23:00:00Z",
       "timestamp_ms": 1795993200000,
-      "minutos_restantes": -76,
-      "estado": "HT",
-      "minuto_juego": "Descanso",
-      "marcador": "52 - 52",
-      "goles_local": 52,
-      "goles_visitante": 52,
+      "minutos_restantes": -91,
+      "estado": "IN_PLAY",
+      "minuto_juego": "6:56 - 3rd",
+      "marcador": "64 - 59",
+      "goles_local": 64,
+      "goles_visitante": 59,
       "mercado": null,
       "tipo_mercado": null,
       "categoria_visual": null,
@@ -111,12 +111,12 @@
       "hora_utc": "2026-11-29T23:00:00Z",
       "utcDate": "2026-11-29T23:00:00Z",
       "timestamp_ms": 1795993200000,
-      "minutos_restantes": -76,
-      "estado": "HT",
-      "minuto_juego": "Descanso",
-      "marcador": "52 - 71",
-      "goles_local": 52,
-      "goles_visitante": 71,
+      "minutos_restantes": -91,
+      "estado": "IN_PLAY",
+      "minuto_juego": "8:12 - 3rd",
+      "marcador": "65 - 83",
+      "goles_local": 65,
+      "goles_visitante": 83,
       "mercado": null,
       "tipo_mercado": null,
       "categoria_visual": null,
@@ -186,12 +186,12 @@
       "hora_utc": "2026-11-29T23:00:00Z",
       "utcDate": "2026-11-29T23:00:00Z",
       "timestamp_ms": 1795993200000,
-      "minutos_restantes": -76,
-      "estado": "HT",
-      "minuto_juego": "Descanso",
-      "marcador": "52 - 52",
-      "goles_local": 52,
-      "goles_visitante": 52,
+      "minutos_restantes": -91,
+      "estado": "IN_PLAY",
+      "minuto_juego": "7:28 - 3rd",
+      "marcador": "68 - 74",
+      "goles_local": 68,
+      "goles_visitante": 74,
       "mercado": null,
       "tipo_mercado": null,
       "categoria_visual": null,
@@ -261,12 +261,12 @@
       "hora_utc": "2026-11-29T23:00:00Z",
       "utcDate": "2026-11-29T23:00:00Z",
       "timestamp_ms": 1795993200000,
-      "minutos_restantes": -76,
-      "estado": "IN_PLAY",
-      "minuto_juego": "1:28 - 2nd",
-      "marcador": "48 - 49",
-      "goles_local": 48,
-      "goles_visitante": 49,
+      "minutos_restantes": -91,
+      "estado": "HT",
+      "minuto_juego": "Descanso",
+      "marcador": "50 - 54",
+      "goles_local": 50,
+      "goles_visitante": 54,
       "mercado": null,
       "tipo_mercado": null,
       "categoria_visual": null,
@@ -336,7 +336,7 @@
       "hora_utc": "2026-11-30T01:30:00Z",
       "utcDate": "2026-11-30T01:30:00Z",
       "timestamp_ms": 1796002200000,
-      "minutos_restantes": 74,
+      "minutos_restantes": 59,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -605,9 +605,9 @@
         "pts_local": 115.0,
         "pts_visitante": 107.8,
         "margen": 7.2,
-        "total": 222.8,
-        "prob_local": 71.0,
-        "prob_visitante": 29.0
+        "total": 222.9,
+        "prob_local": 70.8,
+        "prob_visitante": 29.2
       }
     },
     {
@@ -627,42 +627,141 @@
       "hora_utc": "2026-11-30T02:00:00Z",
       "utcDate": "2026-11-30T02:00:00Z",
       "timestamp_ms": 1796004000000,
-      "minutos_restantes": 104,
+      "minutos_restantes": 89,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
       "goles_local": null,
       "goles_visitante": null,
-      "mercado": null,
-      "tipo_mercado": null,
-      "categoria_visual": null,
-      "equipo_pronosticado": null,
-      "cuota": null,
-      "prob_modelo": null,
-      "ev": null,
-      "ev_numero": null,
-      "stake": null,
-      "n_casas": null,
-      "casa": null,
-      "sel": null,
+      "mercado": "Hándicap Minnesota Timberwolves -9.5",
+      "tipo_mercado": "HANDICAP",
+      "categoria_visual": "handicap",
+      "equipo_pronosticado": "Minnesota Timberwolves",
+      "cuota": 2.0,
+      "prob_modelo": "52.6%",
+      "ev": "+5.3%",
+      "ev_numero": 5.3,
+      "stake": 1,
+      "n_casas": 15,
+      "casa": "William Hill",
+      "sel": {
+        "t": "HC",
+        "team": "V",
+        "l": -9.5
+      },
       "cuota_ref": null,
       "cuota_minima": null,
-      "sin_modelo_ok": null,
+      "sin_modelo_ok": false,
       "solo_modelo": null,
       "ht_local": null,
       "ht_visitante": null,
       "push": false,
-      "prob_mercado": null,
-      "prob_estadistica": null,
-      "confirmado_stats": null,
-      "xg_local": null,
-      "xg_visitante": null,
-      "tiene_pronostico": false,
-      "analizado": false,
+      "prob_mercado": 49.6,
+      "prob_estadistica": 58.2,
+      "confirmado_stats": true,
+      "xg_local": 105.3,
+      "xg_visitante": 117.5,
+      "tiene_pronostico": true,
+      "analizado": true,
       "nota_cuotas": null,
-      "fav": null,
+      "fav": {
+        "por_casa": {
+          "William Hill": [
+            {
+              "mercado": "Hándicap Minnesota Timberwolves -9.5",
+              "tipo": "HANDICAP",
+              "sel": {
+                "t": "HC",
+                "team": "V",
+                "l": -9.5
+              },
+              "equipo": "Minnesota Timberwolves",
+              "cuota": 2.0,
+              "prob": 0.5264,
+              "ev": 5.3,
+              "confirmado": true
+            },
+            {
+              "mercado": "Más de 220.5 Puntos (Over 220.5)",
+              "tipo": "PUNTOS",
+              "sel": {
+                "t": "TOT",
+                "s": "O",
+                "l": 220.5
+              },
+              "equipo": null,
+              "cuota": 1.95,
+              "prob": 0.5214,
+              "ev": 1.7,
+              "confirmado": true
+            }
+          ],
+          "Betsson": [
+            {
+              "mercado": "Hándicap Minnesota Timberwolves -9.5",
+              "tipo": "HANDICAP",
+              "sel": {
+                "t": "HC",
+                "team": "V",
+                "l": -9.5
+              },
+              "equipo": "Minnesota Timberwolves",
+              "cuota": 1.93,
+              "prob": 0.5256,
+              "ev": 1.4,
+              "confirmado": true
+            }
+          ],
+          "888sport": [
+            {
+              "mercado": "Hándicap Minnesota Timberwolves -9.5",
+              "tipo": "HANDICAP",
+              "sel": {
+                "t": "HC",
+                "team": "V",
+                "l": -9.5
+              },
+              "equipo": "Minnesota Timberwolves",
+              "cuota": 2.0,
+              "prob": 0.5264,
+              "ev": 5.3,
+              "confirmado": true
+            },
+            {
+              "mercado": "Más de 220.5 Puntos (Over 220.5)",
+              "tipo": "PUNTOS",
+              "sel": {
+                "t": "TOT",
+                "s": "O",
+                "l": 220.5
+              },
+              "equipo": null,
+              "cuota": 1.95,
+              "prob": 0.5214,
+              "ev": 1.7,
+              "confirmado": true
+            }
+          ],
+          "Nordic Bet": [
+            {
+              "mercado": "Hándicap Minnesota Timberwolves -9.5",
+              "tipo": "HANDICAP",
+              "sel": {
+                "t": "HC",
+                "team": "V",
+                "l": -9.5
+              },
+              "equipo": "Minnesota Timberwolves",
+              "cuota": 1.93,
+              "prob": 0.5256,
+              "ev": 1.4,
+              "confirmado": true
+            }
+          ]
+        }
+      },
       "semana_id": "2026-W49",
-      "telegram_enviado": false,
+      "telegram_enviado": true,
       "es_empate_ht": false,
       "acertado": null,
       "form_info": {
@@ -681,8 +780,8 @@
         "pts_visitante": 117.5,
         "margen": -12.2,
         "total": 222.9,
-        "prob_local": 17.8,
-        "prob_visitante": 82.2
+        "prob_local": 17.9,
+        "prob_visitante": 82.1
       }
     },
     {
@@ -702,7 +801,7 @@
       "hora_utc": "2026-12-01T00:00:00Z",
       "utcDate": "2026-12-01T00:00:00Z",
       "timestamp_ms": 1796083200000,
-      "minutos_restantes": 1424,
+      "minutos_restantes": 1409,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -756,8 +855,8 @@
         "pts_visitante": 108.1,
         "margen": 0.0,
         "total": 216.2,
-        "prob_local": 49.3,
-        "prob_visitante": 50.7
+        "prob_local": 50.2,
+        "prob_visitante": 49.8
       }
     },
     {
@@ -777,7 +876,7 @@
       "hora_utc": "2026-12-01T00:00:00Z",
       "utcDate": "2026-12-01T00:00:00Z",
       "timestamp_ms": 1796083200000,
-      "minutos_restantes": 1424,
+      "minutos_restantes": 1409,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -830,9 +929,9 @@
         "pts_local": 114.7,
         "pts_visitante": 111.0,
         "margen": 3.7,
-        "total": 225.7,
-        "prob_local": 61.5,
-        "prob_visitante": 38.5
+        "total": 225.8,
+        "prob_local": 61.1,
+        "prob_visitante": 38.9
       }
     },
     {
@@ -852,7 +951,7 @@
       "hora_utc": "2026-12-01T00:30:00Z",
       "utcDate": "2026-12-01T00:30:00Z",
       "timestamp_ms": 1796085000000,
-      "minutos_restantes": 1454,
+      "minutos_restantes": 1439,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -903,11 +1002,11 @@
       },
       "prevision": {
         "pts_local": 111.0,
-        "pts_visitante": 116.8,
+        "pts_visitante": 116.7,
         "margen": -5.7,
         "total": 227.8,
-        "prob_local": 33.4,
-        "prob_visitante": 66.6
+        "prob_local": 32.9,
+        "prob_visitante": 67.1
       }
     },
     {
@@ -927,7 +1026,7 @@
       "hora_utc": "2026-12-01T00:30:00Z",
       "utcDate": "2026-12-01T00:30:00Z",
       "timestamp_ms": 1796085000000,
-      "minutos_restantes": 1454,
+      "minutos_restantes": 1439,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -977,12 +1076,12 @@
         "real": true
       },
       "prevision": {
-        "pts_local": 116.8,
+        "pts_local": 116.9,
         "pts_visitante": 110.7,
-        "margen": 6.2,
-        "total": 227.5,
-        "prob_local": 68.1,
-        "prob_visitante": 31.9
+        "margen": 6.1,
+        "total": 227.6,
+        "prob_local": 67.1,
+        "prob_visitante": 32.9
       }
     },
     {
@@ -1002,7 +1101,7 @@
       "hora_utc": "2026-12-01T01:00:00Z",
       "utcDate": "2026-12-01T01:00:00Z",
       "timestamp_ms": 1796086800000,
-      "minutos_restantes": 1484,
+      "minutos_restantes": 1469,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1055,9 +1154,9 @@
         "pts_local": 107.1,
         "pts_visitante": 109.1,
         "margen": -2.0,
-        "total": 216.2,
-        "prob_local": 44.2,
-        "prob_visitante": 55.8
+        "total": 216.3,
+        "prob_local": 43.7,
+        "prob_visitante": 56.3
       }
     },
     {
@@ -1077,7 +1176,7 @@
       "hora_utc": "2026-12-01T01:00:00Z",
       "utcDate": "2026-12-01T01:00:00Z",
       "timestamp_ms": 1796086800000,
-      "minutos_restantes": 1484,
+      "minutos_restantes": 1469,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1128,7 +1227,7 @@
       },
       "prevision": {
         "pts_local": 106.2,
-        "pts_visitante": 119.2,
+        "pts_visitante": 119.3,
         "margen": -13.1,
         "total": 225.4,
         "prob_local": 16.2,
@@ -1152,7 +1251,7 @@
       "hora_utc": "2026-12-01T03:00:00Z",
       "utcDate": "2026-12-01T03:00:00Z",
       "timestamp_ms": 1796094000000,
-      "minutos_restantes": 1604,
+      "minutos_restantes": 1589,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1202,12 +1301,12 @@
         "real": true
       },
       "prevision": {
-        "pts_local": 116.3,
+        "pts_local": 116.4,
         "pts_visitante": 116.1,
         "margen": 0.2,
-        "total": 232.4,
-        "prob_local": 50.9,
-        "prob_visitante": 49.1
+        "total": 232.5,
+        "prob_local": 50.3,
+        "prob_visitante": 49.7
       }
     },
     {
@@ -1227,7 +1326,7 @@
       "hora_utc": "2026-12-02T00:00:00Z",
       "utcDate": "2026-12-02T00:00:00Z",
       "timestamp_ms": 1796169600000,
-      "minutos_restantes": 2864,
+      "minutos_restantes": 2849,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1281,8 +1380,8 @@
         "pts_visitante": 113.5,
         "margen": 5.0,
         "total": 232.1,
-        "prob_local": 65.2,
-        "prob_visitante": 34.8
+        "prob_local": 64.9,
+        "prob_visitante": 35.1
       }
     },
     {
@@ -1302,7 +1401,7 @@
       "hora_utc": "2026-12-02T00:00:00Z",
       "utcDate": "2026-12-02T00:00:00Z",
       "timestamp_ms": 1796169600000,
-      "minutos_restantes": 2864,
+      "minutos_restantes": 2849,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1377,7 +1476,7 @@
       "hora_utc": "2026-12-02T00:30:00Z",
       "utcDate": "2026-12-02T00:30:00Z",
       "timestamp_ms": 1796171400000,
-      "minutos_restantes": 2894,
+      "minutos_restantes": 2879,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1431,8 +1530,8 @@
         "pts_visitante": 117.4,
         "margen": 0.8,
         "total": 235.6,
-        "prob_local": 52.2,
-        "prob_visitante": 47.8
+        "prob_local": 52.3,
+        "prob_visitante": 47.7
       }
     },
     {
@@ -1452,7 +1551,7 @@
       "hora_utc": "2026-12-02T01:00:00Z",
       "utcDate": "2026-12-02T01:00:00Z",
       "timestamp_ms": 1796173200000,
-      "minutos_restantes": 2924,
+      "minutos_restantes": 2909,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1504,10 +1603,10 @@
       "prevision": {
         "pts_local": 110.0,
         "pts_visitante": 114.6,
-        "margen": -4.7,
-        "total": 224.6,
-        "prob_local": 35.7,
-        "prob_visitante": 64.3
+        "margen": -4.6,
+        "total": 224.5,
+        "prob_local": 35.3,
+        "prob_visitante": 64.7
       }
     },
     {
@@ -1527,7 +1626,7 @@
       "hora_utc": "2026-12-02T01:30:00Z",
       "utcDate": "2026-12-02T01:30:00Z",
       "timestamp_ms": 1796175000000,
-      "minutos_restantes": 2954,
+      "minutos_restantes": 2939,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1579,10 +1678,10 @@
       "prevision": {
         "pts_local": 118.1,
         "pts_visitante": 108.7,
-        "margen": 9.5,
+        "margen": 9.4,
         "total": 226.8,
-        "prob_local": 76.2,
-        "prob_visitante": 23.8
+        "prob_local": 76.4,
+        "prob_visitante": 23.6
       }
     },
     {
@@ -1602,7 +1701,7 @@
       "hora_utc": "2026-12-02T02:00:00Z",
       "utcDate": "2026-12-02T02:00:00Z",
       "timestamp_ms": 1796176800000,
-      "minutos_restantes": 2984,
+      "minutos_restantes": 2969,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1642,22 +1741,22 @@
       "acertado": null,
       "form_info": {
         "ajuste_prob": 0.0,
-        "racha_local": "W-W-W-L-L",
+        "racha_local": "W-W-L-L-L",
         "racha_visitante": "L-L-L-L-L",
-        "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
-        "resumen": "Local: W-W-W-L-L (3V) vs Vis: L-L-L-L-L (0V)",
-        "diferencia_forma": 3,
+        "tendencia": "⚖️ Ligera Ventaja Local",
+        "resumen": "Local: W-W-L-L-L (2V) vs Vis: L-L-L-L-L (0V)",
+        "diferencia_forma": 2,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 117.3,
+        "pts_local": 117.0,
         "pts_visitante": 110.6,
-        "margen": 6.7,
-        "total": 227.9,
-        "prob_local": 69.1,
-        "prob_visitante": 30.9
+        "margen": 6.4,
+        "total": 227.6,
+        "prob_local": 68.5,
+        "prob_visitante": 31.4
       }
     },
     {
@@ -1677,7 +1776,7 @@
       "hora_utc": "2026-12-02T03:00:00Z",
       "utcDate": "2026-12-02T03:00:00Z",
       "timestamp_ms": 1796180400000,
-      "minutos_restantes": 3044,
+      "minutos_restantes": 3029,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1718,21 +1817,21 @@
       "form_info": {
         "ajuste_prob": 0.0,
         "racha_local": "L-L-W-W-L",
-        "racha_visitante": "W-L-L-L-L",
+        "racha_visitante": "L-L-L-L-W",
         "tendencia": "⚖️ Ligera Ventaja Local",
-        "resumen": "Local: L-L-W-W-L (2V) vs Vis: W-L-L-L-L (1V)",
+        "resumen": "Local: L-L-W-W-L (2V) vs Vis: L-L-L-L-W (1V)",
         "diferencia_forma": 1,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 113.0,
+        "pts_local": 112.6,
         "pts_visitante": 107.3,
-        "margen": 5.6,
-        "total": 220.3,
-        "prob_local": 67.3,
-        "prob_visitante": 32.7
+        "margen": 5.3,
+        "total": 219.9,
+        "prob_local": 66.4,
+        "prob_visitante": 33.6
       }
     },
     {
@@ -1752,7 +1851,7 @@
       "hora_utc": "2026-12-02T04:00:00Z",
       "utcDate": "2026-12-02T04:00:00Z",
       "timestamp_ms": 1796184000000,
-      "minutos_restantes": 3104,
+      "minutos_restantes": 3089,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1827,7 +1926,7 @@
       "hora_utc": "2026-12-03T00:00:00Z",
       "utcDate": "2026-12-03T00:00:00Z",
       "timestamp_ms": 1796256000000,
-      "minutos_restantes": 4304,
+      "minutos_restantes": 4289,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1902,7 +2001,7 @@
       "hora_utc": "2026-12-03T00:00:00Z",
       "utcDate": "2026-12-03T00:00:00Z",
       "timestamp_ms": 1796256000000,
-      "minutos_restantes": 4304,
+      "minutos_restantes": 4289,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1955,9 +2054,9 @@
         "pts_local": 115.6,
         "pts_visitante": 115.5,
         "margen": 0.1,
-        "total": 231.0,
-        "prob_local": 50.7,
-        "prob_visitante": 49.3
+        "total": 231.1,
+        "prob_local": 51.4,
+        "prob_visitante": 48.6
       }
     },
     {
@@ -1977,7 +2076,7 @@
       "hora_utc": "2026-12-03T00:30:00Z",
       "utcDate": "2026-12-03T00:30:00Z",
       "timestamp_ms": 1796257800000,
-      "minutos_restantes": 4334,
+      "minutos_restantes": 4319,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2031,8 +2130,8 @@
         "pts_visitante": 96.4,
         "margen": 13.9,
         "total": 206.7,
-        "prob_local": 85.4,
-        "prob_visitante": 14.6
+        "prob_local": 86.1,
+        "prob_visitante": 13.9
       }
     },
     {
@@ -2052,7 +2151,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2102,12 +2201,12 @@
         "real": true
       },
       "prevision": {
-        "pts_local": 112.8,
+        "pts_local": 112.9,
         "pts_visitante": 108.4,
-        "margen": 4.4,
+        "margen": 4.5,
         "total": 221.3,
-        "prob_local": 63.4,
-        "prob_visitante": 36.6
+        "prob_local": 63.6,
+        "prob_visitante": 36.4
       }
     },
     {
@@ -2127,7 +2226,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2179,10 +2278,10 @@
       "prevision": {
         "pts_local": 104.5,
         "pts_visitante": 113.1,
-        "margen": -8.6,
+        "margen": -8.5,
         "total": 217.6,
-        "prob_local": 25.9,
-        "prob_visitante": 74.1
+        "prob_local": 25.6,
+        "prob_visitante": 74.4
       }
     },
     {
@@ -2202,7 +2301,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2256,8 +2355,8 @@
         "pts_visitante": 120.2,
         "margen": -7.6,
         "total": 232.8,
-        "prob_local": 28.6,
-        "prob_visitante": 71.4
+        "prob_local": 27.9,
+        "prob_visitante": 72.1
       }
     },
     {
@@ -2277,7 +2376,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2331,8 +2430,8 @@
         "pts_visitante": 109.1,
         "margen": 9.6,
         "total": 227.8,
-        "prob_local": 76.8,
-        "prob_visitante": 23.2
+        "prob_local": 76.9,
+        "prob_visitante": 23.1
       }
     },
     {
@@ -2352,7 +2451,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2406,8 +2505,8 @@
         "pts_visitante": 108.9,
         "margen": 7.7,
         "total": 225.5,
-        "prob_local": 72.2,
-        "prob_visitante": 27.8
+        "prob_local": 72.1,
+        "prob_visitante": 27.9
       }
     },
     {
@@ -2427,7 +2526,7 @@
       "hora_utc": "2026-12-03T01:00:00Z",
       "utcDate": "2026-12-03T01:00:00Z",
       "timestamp_ms": 1796259600000,
-      "minutos_restantes": 4364,
+      "minutos_restantes": 4349,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2479,10 +2578,10 @@
       "prevision": {
         "pts_local": 116.7,
         "pts_visitante": 106.3,
-        "margen": 10.3,
+        "margen": 10.4,
         "total": 223.0,
-        "prob_local": 77.9,
-        "prob_visitante": 22.1
+        "prob_local": 78.9,
+        "prob_visitante": 21.1
       }
     },
     {
@@ -2502,7 +2601,7 @@
       "hora_utc": "2026-12-03T02:00:00Z",
       "utcDate": "2026-12-03T02:00:00Z",
       "timestamp_ms": 1796263200000,
-      "minutos_restantes": 4424,
+      "minutos_restantes": 4409,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2542,22 +2641,22 @@
       "acertado": null,
       "form_info": {
         "ajuste_prob": 0.0,
-        "racha_local": "W-W-W-L-L",
+        "racha_local": "W-W-L-L-L",
         "racha_visitante": "L-L-W-L-L",
         "tendencia": "⚖️ Ligera Ventaja Local",
-        "resumen": "Local: W-W-W-L-L (3V) vs Vis: L-L-W-L-L (1V)",
-        "diferencia_forma": 2,
+        "resumen": "Local: W-W-L-L-L (2V) vs Vis: L-L-W-L-L (1V)",
+        "diferencia_forma": 1,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 118.9,
-        "pts_visitante": 109.6,
-        "margen": 9.4,
-        "total": 228.5,
-        "prob_local": 76.0,
-        "prob_visitante": 24.0
+        "pts_local": 118.6,
+        "pts_visitante": 109.5,
+        "margen": 9.0,
+        "total": 228.1,
+        "prob_local": 75.8,
+        "prob_visitante": 24.2
       }
     },
     {
@@ -2577,7 +2676,7 @@
       "hora_utc": "2026-12-03T03:30:00Z",
       "utcDate": "2026-12-03T03:30:00Z",
       "timestamp_ms": 1796268600000,
-      "minutos_restantes": 4514,
+      "minutos_restantes": 4499,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2631,19 +2730,19 @@
         "pts_visitante": 115.9,
         "margen": -9.6,
         "total": 222.3,
-        "prob_local": 23.2,
-        "prob_visitante": 76.8
+        "prob_local": 23.1,
+        "prob_visitante": 76.9
       }
     }
   ],
-  "creditos_odds_restantes": 78.0,
+  "creditos_odds_restantes": 75.0,
   "api_cuotas_estado": "ok",
   "creditos_dia": {
     "fecha": "2026-11-30",
     "restante_inicio": 81.0
   },
   "formas_equipos": {
-    "t": "2026-11-30T00:15:41Z",
+    "t": "2026-11-30T00:30:54Z",
     "e": {
       "nba18": "W-W-W-W-L",
       "nba28": "L-L-W-L-W",
@@ -2668,8 +2767,8 @@
       "nba16": "L-W-W-W-L",
       "nba9": "L-L-W-W-L",
       "nba22": "W-L-W-W-W",
-      "nba21": "W-W-W-L-L",
-      "nba26": "W-L-L-L-L",
+      "nba21": "W-W-L-L-L",
+      "nba26": "L-L-L-L-W",
       "nba13": "L-W-W-L-W",
       "nba7": "W-W-W-L-W",
       "nba17": "L-L-W-L-W",
@@ -2742,7 +2841,7 @@
   },
   "telegram_ok": true,
   "diagnostico": {
-    "perfil_mercados": null,
+    "perfil_mercados": "reducido",
     "presupuesto_dia": 81.0,
     "partidos_api": 36,
     "atascados": 0,
@@ -2832,7 +2931,7 @@
       ]
     },
     "resultados_por_liga": {
-      "NBA": 303,
+      "NBA": 304,
       "EL": 140,
       "BCL": 42,
       "ACB": 46
@@ -6306,8 +6405,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "64 - 59",
       "marcador_final": "86 - 104",
       "finalizado": true,
       "acertado": false,
@@ -11573,8 +11672,8 @@
           "media": 6.1,
           "cuota": 1.39,
           "fecha_hora_display": "29/11 • 23:00",
-          "res": null,
-          "valor": null
+          "res": false,
+          "valor": 2
         }
       ],
       "casa": null,
@@ -11591,12 +11690,12 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "IN_PLAY",
-      "marcador": "103 - 103",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false,
+      "estado_partido": "FINISHED",
+      "marcador": "112 - 105",
+      "marcador_final": "112 - 105",
+      "finalizado": true,
+      "acertado": false,
+      "liquidada_telegram": true,
       "cuotas_reales": false,
       "solo_modelo": true,
       "arriesgada": {
@@ -11608,11 +11707,13 @@
             "jid": "nba3136193",
             "stat": "ast",
             "l": 6.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 2
           }
         ],
         "prob": 42.6,
-        "cuota_min": 2.53
+        "cuota_min": 2.53,
+        "acertado": false
       }
     },
     {
@@ -11650,8 +11751,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "64 - 59",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -11692,8 +11793,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "68 - 74",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -11734,8 +11835,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "IN_PLAY",
-      "marcador": "48 - 49",
+      "estado_partido": "HT",
+      "marcador": "50 - 54",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -11783,8 +11884,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "64 - 59",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -11849,8 +11950,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 71",
+      "estado_partido": "IN_PLAY",
+      "marcador": "65 - 83",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -11949,8 +12050,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "68 - 74",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -12031,8 +12132,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "HT",
-      "marcador": "52 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "68 - 74",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -12131,8 +12232,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "IN_PLAY",
-      "marcador": "48 - 49",
+      "estado_partido": "HT",
+      "marcador": "50 - 54",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -12213,8 +12314,8 @@
       "semana_id": "2026-W48",
       "es_ht": false,
       "es_semana_actual": false,
-      "estado_partido": "IN_PLAY",
-      "marcador": "48 - 49",
+      "estado_partido": "HT",
+      "marcador": "50 - 54",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
@@ -12343,6 +12444,230 @@
         ],
         "prob": 47.0,
         "cuota_min": 2.3
+      }
+    },
+    {
+      "id_partido": "nba401910060",
+      "id_alerta": "nba401910060_HANDICAP",
+      "partido": "Sacramento Kings vs Minnesota Timberwolves",
+      "local": "Sacramento Kings",
+      "visitante": "Minnesota Timberwolves",
+      "escudo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+      "escudo_visitante": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+      "mercado": "Hándicap Minnesota Timberwolves -9.5",
+      "tipo_mercado": "HANDICAP",
+      "categoria_visual": "handicap",
+      "equipo_pronosticado": "Minnesota Timberwolves",
+      "casa": "William Hill",
+      "sel": {
+        "t": "HC",
+        "team": "V",
+        "l": -9.5
+      },
+      "cuota_ref": null,
+      "cuota_minima": null,
+      "prob_modelo": "52.6%",
+      "cuotas_reales": true,
+      "solo_modelo": false,
+      "liga": "NBA",
+      "liga_code": "NBA",
+      "confirmado_stats": true,
+      "cuota": "@2.0",
+      "ev": "+5.3%",
+      "stake": "1/10",
+      "hora": "03:00",
+      "fecha": "2026-11-30",
+      "fecha_hora_display": "30/11 • 03:00",
+      "semana_id": "2026-W49",
+      "es_ht": false,
+      "es_semana_actual": true,
+      "estado_partido": "TIMED",
+      "marcador": null,
+      "marcador_final": null,
+      "finalizado": false,
+      "acertado": null,
+      "liquidada_telegram": false
+    },
+    {
+      "id_partido": "nba401910060",
+      "id_alerta": "MM_nba401910060",
+      "partido": "Sacramento Kings vs Minnesota Timberwolves",
+      "mercado": "Ayo Dosunmu: Más de 9,5 puntos + De'Andre Hunter: Más de 2,5 rebotes + Keegan Murray: Más de 9,5 puntos",
+      "tipo_mercado": "MYMATCH",
+      "categoria_visual": "mymatch",
+      "es_mymatch": true,
+      "titulo": "Combinada",
+      "legs": [
+        {
+          "t": "JUG",
+          "jid": "nba4397002",
+          "jugador": "Ayo Dosunmu",
+          "stat": "pts",
+          "l": 9.5,
+          "equipo": "nba16",
+          "nombre_equipo": null,
+          "mercado": "Ayo Dosunmu: Más de 9,5 puntos",
+          "partido": "Sacramento Kings vs Minnesota Timberwolves",
+          "prob": 93.0,
+          "media": 21.2,
+          "cuota": 1.08,
+          "fecha_hora_display": "30/11 • 03:00",
+          "res": null,
+          "valor": null
+        },
+        {
+          "t": "JUG",
+          "jid": "nba4065732",
+          "jugador": "De'Andre Hunter",
+          "stat": "reb",
+          "l": 2.5,
+          "equipo": "nba23",
+          "nombre_equipo": null,
+          "mercado": "De'Andre Hunter: Más de 2,5 rebotes",
+          "partido": "Sacramento Kings vs Minnesota Timberwolves",
+          "prob": 89.0,
+          "media": 5.4,
+          "cuota": 1.12,
+          "fecha_hora_display": "30/11 • 03:00",
+          "res": null,
+          "valor": null
+        },
+        {
+          "t": "JUG",
+          "jid": "nba4594327",
+          "jugador": "Keegan Murray",
+          "stat": "pts",
+          "l": 9.5,
+          "equipo": "nba23",
+          "nombre_equipo": null,
+          "mercado": "Keegan Murray: Más de 9,5 puntos",
+          "partido": "Sacramento Kings vs Minnesota Timberwolves",
+          "prob": 88.8,
+          "media": 14.6,
+          "cuota": 1.13,
+          "fecha_hora_display": "30/11 • 03:00",
+          "res": null,
+          "valor": null
+        }
+      ],
+      "casa": "Winamax (combinada)",
+      "cuota": "@1.47",
+      "cuota_minima": true,
+      "ev": "+8.0%",
+      "prob_combinada": 73.4,
+      "stake": "1/10",
+      "hora": "03:00",
+      "fecha": "2026-11-30",
+      "fecha_hora_display": "30/11 • 03:00",
+      "liga": "NBA",
+      "liga_code": "NBA",
+      "semana_id": "2026-W49",
+      "es_ht": false,
+      "es_semana_actual": true,
+      "estado_partido": "TIMED",
+      "marcador": null,
+      "marcador_final": null,
+      "finalizado": false,
+      "acertado": null,
+      "liquidada_telegram": false,
+      "cuotas_reales": false,
+      "solo_modelo": true,
+      "arriesgada": {
+        "mercado": "Ayo Dosunmu: Más de 14,5 puntos + De'Andre Hunter: Más de 4,5 rebotes + Keegan Murray: Más de 14,5 puntos",
+        "patas": [
+          {
+            "mercado": "Ayo Dosunmu: Más de 14,5 puntos",
+            "prob": 76.3,
+            "jid": "nba4397002",
+            "stat": "pts",
+            "l": 14.5,
+            "t": "JUG"
+          },
+          {
+            "mercado": "De'Andre Hunter: Más de 4,5 rebotes",
+            "prob": 62.3,
+            "jid": "nba4065732",
+            "stat": "reb",
+            "l": 4.5,
+            "t": "JUG"
+          },
+          {
+            "mercado": "Keegan Murray: Más de 14,5 puntos",
+            "prob": 51.1,
+            "jid": "nba4594327",
+            "stat": "pts",
+            "l": 14.5,
+            "t": "JUG"
+          }
+        ],
+        "prob": 24.2,
+        "cuota_min": 4.47
+      }
+    },
+    {
+      "id_partido": "nba401910060",
+      "id_alerta": "PROP_nba401910060",
+      "partido": "Sacramento Kings vs Minnesota Timberwolves",
+      "mercado": "De'Andre Hunter: Más de 19,5 puntos + rebotes + asistencias",
+      "tipo_mercado": "JUGADOR",
+      "categoria_visual": "jugador",
+      "es_mymatch": true,
+      "titulo": "Jugador",
+      "legs": [
+        {
+          "t": "JUG",
+          "jid": "nba4065732",
+          "jugador": "De'Andre Hunter",
+          "stat": "pra",
+          "l": 19.5,
+          "equipo": "nba23",
+          "nombre_equipo": null,
+          "mercado": "De'Andre Hunter: Más de 19,5 puntos + rebotes + asistencias",
+          "partido": "Sacramento Kings vs Minnesota Timberwolves",
+          "prob": 72.4,
+          "media": 25.1,
+          "cuota": 1.38,
+          "fecha_hora_display": "30/11 • 03:00",
+          "res": null,
+          "valor": null
+        }
+      ],
+      "casa": null,
+      "cuota": "@1.49",
+      "cuota_minima": true,
+      "ev": "+8.0%",
+      "prob_combinada": 72.4,
+      "stake": "1/10",
+      "hora": "03:00",
+      "fecha": "2026-11-30",
+      "fecha_hora_display": "30/11 • 03:00",
+      "liga": "NBA",
+      "liga_code": "NBA",
+      "semana_id": "2026-W49",
+      "es_ht": false,
+      "es_semana_actual": true,
+      "estado_partido": "TIMED",
+      "marcador": null,
+      "marcador_final": null,
+      "finalizado": false,
+      "acertado": null,
+      "liquidada_telegram": false,
+      "cuotas_reales": false,
+      "solo_modelo": true,
+      "arriesgada": {
+        "mercado": "De'Andre Hunter: Más de 24,5 puntos + rebotes + asistencias",
+        "patas": [
+          {
+            "mercado": "De'Andre Hunter: Más de 24,5 puntos + rebotes + asistencias",
+            "prob": 50.9,
+            "jid": "nba4065732",
+            "stat": "pra",
+            "l": 24.5,
+            "t": "JUG"
+          }
+        ],
+        "prob": 50.9,
+        "cuota_min": 2.12
       }
     }
   ]
