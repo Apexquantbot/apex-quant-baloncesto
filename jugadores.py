@@ -30,6 +30,8 @@ MAX_BOX_CICLO = {"NBA": int(os.getenv("PROPS_MAX_BOX_NBA", "60")), "EL": int(os.
 MIN_MINUTOS = {"NBA": 22.0, "EL": 18.0}         # solo jugadores con minutos importantes
 MIN_PARTIDOS_JUG = 4
 MARGEN_PROPS = 1.08          # cuota mínima = cuota justa del modelo + 8% (más margen: el modelo de jugadores tiene más incertidumbre)
+MARGEN_SIMPLE = {"pts": 1.12}   # ene-2027: «puntos» suelto apenas ganaba (+1 %): se le exige más margen
+ARRIESGADAS_ACTIVAS = os.getenv("ARRIESGADAS_ACTIVAS", "0") == "1"   # ene-2027: empataban (+2,8 %), desactivadas
 PROB_TOPE = 0.93             # nunca se considera una selección más segura que esto
 PATA_PROB_MIN = 0.78         # selecciones "seguras" para el MyMatch
 MYMATCH_MAX_PATAS = int(os.getenv("MYMATCH_MAX_PATAS", "3"))
@@ -506,7 +508,7 @@ def _alerta_base(partido, semana_id, id_alerta, patas, p, cuota_min, titulo, arr
                   "fecha_hora_display": partido.get("fecha_hora_display"), "res": None, "valor": None} for pt in patas],
         "casa": "Winamax (combinada)" if len(patas) > 1 else None,
         "cuota": f"@{cuota_min}", "cuota_minima": True,
-        "ev": f"+{round((MARGEN_PROPS - 1) * 100, 1)}%",
+        "ev": f"+{round((cuota_min * p - 1) * 100, 1)}%",
         "prob_combinada": round(p * 100, 1), "stake": "1/10",
         "hora": partido.get("hora"), "fecha": partido.get("fecha"), "fecha_hora_display": partido.get("fecha_hora_display"),
         "liga": partido.get("liga"), "liga_code": partido.get("liga_code"),
@@ -586,7 +588,7 @@ def generar_alertas(partidos_web, store, resultados, fuerzas_por_liga, alertas, 
             mm = elegir_mymatch(cands, patas_eq)
             if mm:
                 a = _alerta_base(p, semana_id, id_mm, mm["patas"], mm["p"], mm["cuota_min"], "Combinada",
-                                 version_arriesgada(mm["patas"], cands))
+                                 version_arriesgada(mm["patas"], cands) if ARRIESGADAS_ACTIVAS else None)
                 enviar(mensaje_alerta(a, mr), url_accion=app_url, texto_boton="📱 Abrir en Web App")
                 alertas.append(a)
                 existentes.add(id_mm)
@@ -596,8 +598,9 @@ def generar_alertas(partidos_web, store, resultados, fuerzas_por_liga, alertas, 
             usados = {(l.get("jid"), l.get("stat")) for a in alertas if a.get("id_alerta") == id_mm for l in a.get("legs", [])}
             s = elegir_simple([c for c in cands if (c["jid"], c["stat"]) not in usados])
             if s:
-                cuota_min = round(MARGEN_PROPS / s["p"], 2)
-                a = _alerta_base(p, semana_id, id_s, [s], s["p"], cuota_min, "Jugador", version_arriesgada([s], cands))
+                cuota_min = round(MARGEN_SIMPLE.get(s.get("stat"), MARGEN_PROPS) / s["p"], 2)
+                a = _alerta_base(p, semana_id, id_s, [s], s["p"], cuota_min, "Jugador",
+                                 version_arriesgada([s], cands) if ARRIESGADAS_ACTIVAS else None)
                 enviar(mensaje_alerta(a, mr), url_accion=app_url, texto_boton="📱 Abrir en Web App")
                 alertas.append(a)
                 existentes.add(id_s)

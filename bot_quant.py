@@ -12,7 +12,7 @@ from urllib.parse import quote
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
-VERSION = "1.3"
+VERSION = "1.4"
 
 # ==============================================================================
 # APEX QUANT BASKET
@@ -86,7 +86,7 @@ VENTANA_MIN = 15
 VENTANA_MAX = 90
 
 # Pronóstico solo con el modelo (ligas sin cuotas en The Odds API)
-MODELO_SOLO_ACTIVO = os.getenv("MODELO_SOLO_ACTIVO", "1") == "1"
+MODELO_SOLO_ACTIVO = os.getenv("MODELO_SOLO_ACTIVO", "0") == "1"   # ene-2027: ganador ACB/BCL sin cuotas, desactivado
 MODELO_SOLO_PROB_MIN = float(os.getenv("MODELO_SOLO_PROB_MIN", "0.70"))   # solo favoritos claros
 MODELO_SOLO_MIN_PARTIDOS = int(os.getenv("MODELO_SOLO_MIN_PARTIDOS", "8"))   # sin mercado que lo contraste, más datos
 MODELO_SOLO_MARGEN = 1.05      # la cuota mínima exige un 5% de ventaja sobre la cuota justa del modelo
@@ -179,7 +179,8 @@ PERFILES_MERCADOS = {
 }
 ODDS_PERFIL = os.getenv("ODDS_PERFIL", "reducido")      # reducido | auto | basico | medio | completo
 # Familias de mercado que se analizan (el resto se ignora aunque la casa los ofrezca)
-MERCADOS_ACTIVOS = {m.strip().upper() for m in os.getenv("MERCADOS_ACTIVOS", "ML,HC,TOT,TT").split(",") if m.strip()}
+# ene-2027: solo hándicap (ganador y total de puntos perdían dinero)
+MERCADOS_ACTIVOS = {m.strip().upper() for m in os.getenv("MERCADOS_ACTIVOS", "HC").split(",") if m.strip()}
 ODDS_MARKETS_FORZADOS = os.getenv("ODDS_MARKETS", "")   # si se define, sustituye al perfil
 
 
