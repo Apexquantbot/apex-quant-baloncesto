@@ -1,7 +1,7 @@
 {
   "version_bot": "1.3",
-  "ultima_actualizacion": "04:30",
-  "ultima_actualizacion_utc": "2027-01-01T03:30:53Z",
+  "ultima_actualizacion": "04:45",
+  "ultima_actualizacion_utc": "2027-01-01T03:45:38Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W53",
   "lunes_semana": "2026-12-28",
@@ -10,12 +10,12 @@
   "resumen_semanal_completo": true,
   "resumen_mensual_enviado_para": "2026-12",
   "metricas_semana": {
-    "finalizadas": 139,
-    "acertadas": 72,
-    "falladas": 67,
-    "unidades_apostadas": 108.5,
-    "unidades_netas": -4.54,
-    "roi_pct": -4.2
+    "finalizadas": 148,
+    "acertadas": 76,
+    "falladas": 72,
+    "unidades_apostadas": 115.5,
+    "unidades_netas": -5.01,
+    "roi_pct": -4.3
   },
   "total_partidos_hoy": 82,
   "partidos": [
@@ -36,7 +36,7 @@
       "hora_utc": "2026-12-31T00:00:00Z",
       "utcDate": "2026-12-31T00:00:00Z",
       "timestamp_ms": 1798675200000,
-      "minutos_restantes": -1651,
+      "minutos_restantes": -1666,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "115 - 97",
@@ -111,7 +111,7 @@
       "hora_utc": "2026-12-31T00:30:00Z",
       "utcDate": "2026-12-31T00:30:00Z",
       "timestamp_ms": 1798677000000,
-      "minutos_restantes": -1621,
+      "minutos_restantes": -1636,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "113 - 100",
@@ -186,7 +186,7 @@
       "hora_utc": "2026-12-31T01:00:00Z",
       "utcDate": "2026-12-31T01:00:00Z",
       "timestamp_ms": 1798678800000,
-      "minutos_restantes": -1591,
+      "minutos_restantes": -1606,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "100 - 115",
@@ -261,7 +261,7 @@
       "hora_utc": "2026-12-31T02:00:00Z",
       "utcDate": "2026-12-31T02:00:00Z",
       "timestamp_ms": 1798682400000,
-      "minutos_restantes": -1531,
+      "minutos_restantes": -1546,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "123 - 117",
@@ -336,7 +336,7 @@
       "hora_utc": "2026-12-31T02:00:00Z",
       "utcDate": "2026-12-31T02:00:00Z",
       "timestamp_ms": 1798682400000,
-      "minutos_restantes": -1531,
+      "minutos_restantes": -1546,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "111 - 115",
@@ -411,7 +411,7 @@
       "hora_utc": "2026-12-31T03:00:00Z",
       "utcDate": "2026-12-31T03:00:00Z",
       "timestamp_ms": 1798686000000,
-      "minutos_restantes": -1471,
+      "minutos_restantes": -1486,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "106 - 105",
@@ -486,7 +486,7 @@
       "hora_utc": "2026-12-31T18:00:00Z",
       "utcDate": "2026-12-31T18:00:00Z",
       "timestamp_ms": 1798740000000,
-      "minutos_restantes": -571,
+      "minutos_restantes": -586,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "93 - 115",
@@ -561,7 +561,7 @@
       "hora_utc": "2026-12-31T20:00:00Z",
       "utcDate": "2026-12-31T20:00:00Z",
       "timestamp_ms": 1798747200000,
-      "minutos_restantes": -451,
+      "minutos_restantes": -466,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "128 - 111",
@@ -636,7 +636,7 @@
       "hora_utc": "2026-12-31T20:00:00Z",
       "utcDate": "2026-12-31T20:00:00Z",
       "timestamp_ms": 1798747200000,
-      "minutos_restantes": -451,
+      "minutos_restantes": -466,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "135 - 123",
@@ -711,7 +711,7 @@
       "hora_utc": "2026-12-31T20:00:00Z",
       "utcDate": "2026-12-31T20:00:00Z",
       "timestamp_ms": 1798747200000,
-      "minutos_restantes": -451,
+      "minutos_restantes": -466,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "110 - 135",
@@ -786,7 +786,7 @@
       "hora_utc": "2026-12-31T21:00:00Z",
       "utcDate": "2026-12-31T21:00:00Z",
       "timestamp_ms": 1798750800000,
-      "minutos_restantes": -391,
+      "minutos_restantes": -406,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "114 - 123",
@@ -861,7 +861,7 @@
       "hora_utc": "2026-12-31T23:00:00Z",
       "utcDate": "2026-12-31T23:00:00Z",
       "timestamp_ms": 1798758000000,
-      "minutos_restantes": -271,
+      "minutos_restantes": -286,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "105 - 129",
@@ -936,12 +936,12 @@
       "hora_utc": "2027-01-01T01:00:00Z",
       "utcDate": "2027-01-01T01:00:00Z",
       "timestamp_ms": 1798765200000,
-      "minutos_restantes": -151,
-      "estado": "IN_PLAY",
-      "minuto_juego": "7.1 - 4th",
-      "marcador": "109 - 115",
-      "goles_local": 109,
-      "goles_visitante": 115,
+      "minutos_restantes": -166,
+      "estado": "FINISHED",
+      "minuto_juego": null,
+      "marcador": "111 - 116",
+      "goles_local": 111,
+      "goles_visitante": 116,
       "mercado": "Hándicap New Orleans Pelicans +10",
       "tipo_mercado": "HANDICAP",
       "categoria_visual": "handicap",
@@ -1028,13 +1028,13 @@
       "semana_id": "2026-W53",
       "telegram_enviado": true,
       "es_empate_ht": false,
-      "acertado": null,
+      "acertado": true,
       "form_info": {
         "ajuste_prob": 0.0,
         "racha_local": "L-L-L-L-L",
-        "racha_visitante": "W-L-L-W-W",
+        "racha_visitante": "L-L-W-W-W",
         "tendencia": "🔥 Racha Favorable Visitante (+Dinámica)",
-        "resumen": "Local: L-L-L-L-L (0V) vs Vis: W-L-L-W-W (3V)",
+        "resumen": "Local: L-L-L-L-L (0V) vs Vis: L-L-W-W-W (3V)",
         "diferencia_forma": -3,
         "es_club_top_local": false,
         "es_club_top_vis": false,
@@ -1066,11 +1066,11 @@
       "hora_utc": "2027-01-01T01:00:00Z",
       "utcDate": "2027-01-01T01:00:00Z",
       "timestamp_ms": 1798765200000,
-      "minutos_restantes": -151,
-      "estado": "IN_PLAY",
-      "minuto_juego": "26.1 - 4th",
-      "marcador": "112 - 109",
-      "goles_local": 112,
+      "minutos_restantes": -166,
+      "estado": "FINISHED",
+      "minuto_juego": null,
+      "marcador": "114 - 109",
+      "goles_local": 114,
       "goles_visitante": 109,
       "mercado": "Más de 226.5 Puntos (Over 226.5)",
       "tipo_mercado": "PUNTOS",
@@ -1250,14 +1250,14 @@
       "semana_id": "2026-W53",
       "telegram_enviado": false,
       "es_empate_ht": false,
-      "acertado": null,
+      "acertado": false,
       "form_info": {
         "ajuste_prob": 0.0,
-        "racha_local": "L-W-W-W-W",
-        "racha_visitante": "W-L-L-L-L",
+        "racha_local": "W-W-W-W-W",
+        "racha_visitante": "L-L-L-L-L",
         "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
-        "resumen": "Local: L-W-W-W-W (4V) vs Vis: W-L-L-L-L (1V)",
-        "diferencia_forma": 3,
+        "resumen": "Local: W-W-W-W-W (5V) vs Vis: L-L-L-L-L (0V)",
+        "diferencia_forma": 5,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
@@ -1288,12 +1288,12 @@
       "hora_utc": "2027-01-01T02:00:00Z",
       "utcDate": "2027-01-01T02:00:00Z",
       "timestamp_ms": 1798768800000,
-      "minutos_restantes": -91,
-      "estado": "HT",
-      "minuto_juego": "Descanso",
-      "marcador": "71 - 52",
-      "goles_local": 71,
-      "goles_visitante": 52,
+      "minutos_restantes": -106,
+      "estado": "IN_PLAY",
+      "minuto_juego": "6:50 - 3rd",
+      "marcador": "79 - 67",
+      "goles_local": 79,
+      "goles_visitante": 67,
       "mercado": "Más de 213.5 Puntos (Over 213.5)",
       "tipo_mercado": "PUNTOS",
       "categoria_visual": "puntos",
@@ -1402,7 +1402,7 @@
       "hora_utc": "2027-01-01T22:00:00Z",
       "utcDate": "2027-01-01T22:00:00Z",
       "timestamp_ms": 1798840800000,
-      "minutos_restantes": 1109,
+      "minutos_restantes": 1094,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1477,7 +1477,7 @@
       "hora_utc": "2027-01-02T00:30:00Z",
       "utcDate": "2027-01-02T00:30:00Z",
       "timestamp_ms": 1798849800000,
-      "minutos_restantes": 1259,
+      "minutos_restantes": 1244,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1531,8 +1531,8 @@
         "pts_visitante": 105.6,
         "margen": 2.6,
         "total": 213.9,
-        "prob_local": 57.9,
-        "prob_visitante": 42.1
+        "prob_local": 57.6,
+        "prob_visitante": 42.4
       }
     },
     {
@@ -1552,7 +1552,7 @@
       "hora_utc": "2027-01-02T00:30:00Z",
       "utcDate": "2027-01-02T00:30:00Z",
       "timestamp_ms": 1798849800000,
-      "minutos_restantes": 1259,
+      "minutos_restantes": 1244,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1606,8 +1606,8 @@
         "pts_visitante": 108.5,
         "margen": 6.8,
         "total": 223.9,
-        "prob_local": 69.1,
-        "prob_visitante": 30.9
+        "prob_local": 69.4,
+        "prob_visitante": 30.6
       }
     },
     {
@@ -1627,7 +1627,7 @@
       "hora_utc": "2027-01-02T01:00:00Z",
       "utcDate": "2027-01-02T01:00:00Z",
       "timestamp_ms": 1798851600000,
-      "minutos_restantes": 1289,
+      "minutos_restantes": 1274,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1681,8 +1681,8 @@
         "pts_visitante": 116.8,
         "margen": -5.8,
         "total": 227.8,
-        "prob_local": 33.6,
-        "prob_visitante": 66.4
+        "prob_local": 33.4,
+        "prob_visitante": 66.6
       }
     },
     {
@@ -1702,7 +1702,7 @@
       "hora_utc": "2027-01-02T01:30:00Z",
       "utcDate": "2027-01-02T01:30:00Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 1319,
+      "minutos_restantes": 1304,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1756,8 +1756,8 @@
         "pts_visitante": 111.4,
         "margen": 3.9,
         "total": 226.7,
-        "prob_local": 61.5,
-        "prob_visitante": 38.5
+        "prob_local": 61.6,
+        "prob_visitante": 38.4
       }
     },
     {
@@ -1777,7 +1777,7 @@
       "hora_utc": "2027-01-02T02:30:00Z",
       "utcDate": "2027-01-02T02:30:00Z",
       "timestamp_ms": 1798857000000,
-      "minutos_restantes": 1379,
+      "minutos_restantes": 1364,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1831,8 +1831,8 @@
         "pts_visitante": 117.8,
         "margen": -10.3,
         "total": 225.3,
-        "prob_local": 22.2,
-        "prob_visitante": 77.8
+        "prob_local": 22.6,
+        "prob_visitante": 77.4
       }
     },
     {
@@ -1852,7 +1852,7 @@
       "hora_utc": "2027-01-02T18:00:00Z",
       "utcDate": "2027-01-02T18:00:00Z",
       "timestamp_ms": 1798912800000,
-      "minutos_restantes": 2309,
+      "minutos_restantes": 2294,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1902,12 +1902,12 @@
         "real": true
       },
       "prevision": {
-        "pts_local": 113.3,
+        "pts_local": 113.4,
         "pts_visitante": 111.5,
         "margen": 1.8,
-        "total": 224.8,
-        "prob_local": 55.7,
-        "prob_visitante": 44.3
+        "total": 224.9,
+        "prob_local": 55.5,
+        "prob_visitante": 44.5
       }
     },
     {
@@ -1927,7 +1927,7 @@
       "hora_utc": "2027-01-02T22:00:00Z",
       "utcDate": "2027-01-02T22:00:00Z",
       "timestamp_ms": 1798927200000,
-      "minutos_restantes": 2549,
+      "minutos_restantes": 2534,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1981,8 +1981,8 @@
         "pts_visitante": 108.6,
         "margen": 4.0,
         "total": 221.1,
-        "prob_local": 60.8,
-        "prob_visitante": 39.2
+        "prob_local": 61.4,
+        "prob_visitante": 38.6
       }
     },
     {
@@ -2002,7 +2002,7 @@
       "hora_utc": "2027-01-03T00:00:00Z",
       "utcDate": "2027-01-03T00:00:00Z",
       "timestamp_ms": 1798934400000,
-      "minutos_restantes": 2669,
+      "minutos_restantes": 2654,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2055,9 +2055,9 @@
         "pts_local": 112.2,
         "pts_visitante": 113.3,
         "margen": -1.1,
-        "total": 225.4,
-        "prob_local": 46.6,
-        "prob_visitante": 53.4
+        "total": 225.5,
+        "prob_local": 47.0,
+        "prob_visitante": 53.0
       }
     },
     {
@@ -2077,7 +2077,7 @@
       "hora_utc": "2027-01-03T00:00:00Z",
       "utcDate": "2027-01-03T00:00:00Z",
       "timestamp_ms": 1798934400000,
-      "minutos_restantes": 2669,
+      "minutos_restantes": 2654,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2118,21 +2118,21 @@
       "form_info": {
         "ajuste_prob": 0.0,
         "racha_local": "L-L-L-L-L",
-        "racha_visitante": "W-L-L-L-L",
-        "tendencia": "⚖️ Ligera Ventaja Visitante",
-        "resumen": "Local: L-L-L-L-L (0V) vs Vis: W-L-L-L-L (1V)",
-        "diferencia_forma": -1,
+        "racha_visitante": "L-L-L-L-L",
+        "tendencia": "⚖️ Tendencia Equilibrada",
+        "resumen": "Local: L-L-L-L-L (0V) vs Vis: L-L-L-L-L (0V)",
+        "diferencia_forma": 0,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 115.2,
-        "pts_visitante": 117.9,
+        "pts_local": 115.0,
+        "pts_visitante": 117.7,
         "margen": -2.7,
-        "total": 233.1,
-        "prob_local": 42.5,
-        "prob_visitante": 57.5
+        "total": 232.7,
+        "prob_local": 42.7,
+        "prob_visitante": 57.3
       }
     },
     {
@@ -2152,7 +2152,7 @@
       "hora_utc": "2027-01-03T00:30:00Z",
       "utcDate": "2027-01-03T00:30:00Z",
       "timestamp_ms": 1798936200000,
-      "minutos_restantes": 2699,
+      "minutos_restantes": 2684,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2206,8 +2206,8 @@
         "pts_visitante": 113.0,
         "margen": 0.5,
         "total": 226.5,
-        "prob_local": 51.8,
-        "prob_visitante": 48.2
+        "prob_local": 52.2,
+        "prob_visitante": 47.8
       }
     },
     {
@@ -2227,7 +2227,7 @@
       "hora_utc": "2027-01-03T01:00:00Z",
       "utcDate": "2027-01-03T01:00:00Z",
       "timestamp_ms": 1798938000000,
-      "minutos_restantes": 2729,
+      "minutos_restantes": 2714,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2268,9 +2268,9 @@
       "form_info": {
         "ajuste_prob": 0.0,
         "racha_local": "L-W-L-L-L",
-        "racha_visitante": "W-L-L-W-W",
+        "racha_visitante": "L-L-W-W-W",
         "tendencia": "⚠️ Visitante en Alza (+Dinámica)",
-        "resumen": "Local: L-W-L-L-L (1V) vs Vis: W-L-L-W-W (3V)",
+        "resumen": "Local: L-W-L-L-L (1V) vs Vis: L-L-W-W-W (3V)",
         "diferencia_forma": -2,
         "es_club_top_local": false,
         "es_club_top_vis": false,
@@ -2278,11 +2278,11 @@
       },
       "prevision": {
         "pts_local": 115.8,
-        "pts_visitante": 117.1,
-        "margen": -1.3,
+        "pts_visitante": 117.0,
+        "margen": -1.2,
         "total": 232.9,
-        "prob_local": 46.2,
-        "prob_visitante": 53.8
+        "prob_local": 46.1,
+        "prob_visitante": 53.9
       }
     },
     {
@@ -2302,7 +2302,7 @@
       "hora_utc": "2027-01-03T01:00:00Z",
       "utcDate": "2027-01-03T01:00:00Z",
       "timestamp_ms": 1798938000000,
-      "minutos_restantes": 2729,
+      "minutos_restantes": 2714,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2342,22 +2342,22 @@
       "acertado": null,
       "form_info": {
         "ajuste_prob": 0.0,
-        "racha_local": "L-W-W-W-W",
+        "racha_local": "W-W-W-W-W",
         "racha_visitante": "L-W-L-W-L",
-        "tendencia": "⚖️ Ligera Ventaja Local",
-        "resumen": "Local: L-W-W-W-W (4V) vs Vis: L-W-L-W-L (2V)",
-        "diferencia_forma": 2,
+        "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
+        "resumen": "Local: W-W-W-W-W (5V) vs Vis: L-W-L-W-L (2V)",
+        "diferencia_forma": 3,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 117.6,
-        "pts_visitante": 111.1,
+        "pts_local": 117.5,
+        "pts_visitante": 110.9,
         "margen": 6.6,
-        "total": 228.7,
-        "prob_local": 68.2,
-        "prob_visitante": 31.8
+        "total": 228.4,
+        "prob_local": 68.7,
+        "prob_visitante": 31.3
       }
     },
     {
@@ -2377,7 +2377,7 @@
       "hora_utc": "2027-01-03T01:30:00Z",
       "utcDate": "2027-01-03T01:30:00Z",
       "timestamp_ms": 1798939800000,
-      "minutos_restantes": 2759,
+      "minutos_restantes": 2744,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2431,8 +2431,8 @@
         "pts_visitante": 111.3,
         "margen": 2.6,
         "total": 225.3,
-        "prob_local": 57.2,
-        "prob_visitante": 42.8
+        "prob_local": 57.8,
+        "prob_visitante": 42.2
       }
     },
     {
@@ -2452,7 +2452,7 @@
       "hora_utc": "2027-01-03T02:00:00Z",
       "utcDate": "2027-01-03T02:00:00Z",
       "timestamp_ms": 1798941600000,
-      "minutos_restantes": 2789,
+      "minutos_restantes": 2774,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2505,9 +2505,9 @@
         "pts_local": 118.5,
         "pts_visitante": 107.2,
         "margen": 11.3,
-        "total": 225.6,
-        "prob_local": 80.1,
-        "prob_visitante": 19.9
+        "total": 225.7,
+        "prob_local": 79.5,
+        "prob_visitante": 20.5
       }
     },
     {
@@ -2527,7 +2527,7 @@
       "hora_utc": "2027-01-03T03:00:00Z",
       "utcDate": "2027-01-03T03:00:00Z",
       "timestamp_ms": 1798945200000,
-      "minutos_restantes": 2849,
+      "minutos_restantes": 2834,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2602,7 +2602,7 @@
       "hora_utc": "2027-01-03T22:00:00Z",
       "utcDate": "2027-01-03T22:00:00Z",
       "timestamp_ms": 1799013600000,
-      "minutos_restantes": 3989,
+      "minutos_restantes": 3974,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2655,9 +2655,9 @@
         "pts_local": 113.2,
         "pts_visitante": 111.5,
         "margen": 1.7,
-        "total": 224.7,
-        "prob_local": 55.2,
-        "prob_visitante": 44.8
+        "total": 224.8,
+        "prob_local": 54.7,
+        "prob_visitante": 45.3
       }
     },
     {
@@ -2677,7 +2677,7 @@
       "hora_utc": "2027-01-03T22:30:00Z",
       "utcDate": "2027-01-03T22:30:00Z",
       "timestamp_ms": 1799015400000,
-      "minutos_restantes": 4019,
+      "minutos_restantes": 4004,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2731,8 +2731,8 @@
         "pts_visitante": 113.0,
         "margen": -5.3,
         "total": 220.7,
-        "prob_local": 35.2,
-        "prob_visitante": 64.8
+        "prob_local": 35.5,
+        "prob_visitante": 64.5
       }
     },
     {
@@ -2752,7 +2752,7 @@
       "hora_utc": "2027-01-03T23:00:00Z",
       "utcDate": "2027-01-03T23:00:00Z",
       "timestamp_ms": 1799017200000,
-      "minutos_restantes": 4049,
+      "minutos_restantes": 4034,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2827,7 +2827,7 @@
       "hora_utc": "2027-01-04T00:00:00Z",
       "utcDate": "2027-01-04T00:00:00Z",
       "timestamp_ms": 1799020800000,
-      "minutos_restantes": 4109,
+      "minutos_restantes": 4094,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2868,9 +2868,9 @@
       "form_info": {
         "ajuste_prob": 0.0,
         "racha_local": "L-L-L-W-W",
-        "racha_visitante": "W-L-L-W-W",
+        "racha_visitante": "L-L-W-W-W",
         "tendencia": "⚖️ Ligera Ventaja Visitante",
-        "resumen": "Local: L-L-L-W-W (2V) vs Vis: W-L-L-W-W (3V)",
+        "resumen": "Local: L-L-L-W-W (2V) vs Vis: L-L-W-W-W (3V)",
         "diferencia_forma": -1,
         "es_club_top_local": false,
         "es_club_top_vis": false,
@@ -2878,11 +2878,11 @@
       },
       "prevision": {
         "pts_local": 111.7,
-        "pts_visitante": 113.5,
-        "margen": -1.8,
+        "pts_visitante": 113.4,
+        "margen": -1.7,
         "total": 225.2,
-        "prob_local": 44.5,
-        "prob_visitante": 55.5
+        "prob_local": 44.6,
+        "prob_visitante": 55.4
       }
     },
     {
@@ -2902,7 +2902,7 @@
       "hora_utc": "2027-01-04T00:00:00Z",
       "utcDate": "2027-01-04T00:00:00Z",
       "timestamp_ms": 1799020800000,
-      "minutos_restantes": 4109,
+      "minutos_restantes": 4094,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2955,9 +2955,9 @@
         "pts_local": 114.6,
         "pts_visitante": 111.1,
         "margen": 3.5,
-        "total": 225.7,
-        "prob_local": 60.1,
-        "prob_visitante": 39.9
+        "total": 225.8,
+        "prob_local": 59.6,
+        "prob_visitante": 40.4
       }
     },
     {
@@ -2977,7 +2977,7 @@
       "hora_utc": "2027-01-04T00:00:00Z",
       "utcDate": "2027-01-04T00:00:00Z",
       "timestamp_ms": 1799020800000,
-      "minutos_restantes": 4109,
+      "minutos_restantes": 4094,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3027,12 +3027,12 @@
         "real": true
       },
       "prevision": {
-        "pts_local": 120.5,
-        "pts_visitante": 112.9,
+        "pts_local": 120.6,
+        "pts_visitante": 113.0,
         "margen": 7.6,
         "total": 233.5,
-        "prob_local": 71.2,
-        "prob_visitante": 28.8
+        "prob_local": 70.6,
+        "prob_visitante": 29.4
       }
     },
     {
@@ -3052,7 +3052,7 @@
       "hora_utc": "2027-01-04T00:00:00Z",
       "utcDate": "2027-01-04T00:00:00Z",
       "timestamp_ms": 1799020800000,
-      "minutos_restantes": 4109,
+      "minutos_restantes": 4094,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3106,8 +3106,8 @@
         "pts_visitante": 110.6,
         "margen": -4.2,
         "total": 217.0,
-        "prob_local": 37.8,
-        "prob_visitante": 62.2
+        "prob_local": 38.0,
+        "prob_visitante": 62.0
       }
     },
     {
@@ -3127,7 +3127,7 @@
       "hora_utc": "2027-01-04T01:00:00Z",
       "utcDate": "2027-01-04T01:00:00Z",
       "timestamp_ms": 1799024400000,
-      "minutos_restantes": 4169,
+      "minutos_restantes": 4154,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3167,22 +3167,22 @@
       "acertado": null,
       "form_info": {
         "ajuste_prob": 0.0,
-        "racha_local": "L-W-W-W-W",
+        "racha_local": "W-W-W-W-W",
         "racha_visitante": "L-L-L-L-L",
         "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
-        "resumen": "Local: L-W-W-W-W (4V) vs Vis: L-L-L-L-L (0V)",
-        "diferencia_forma": 4,
+        "resumen": "Local: W-W-W-W-W (5V) vs Vis: L-L-L-L-L (0V)",
+        "diferencia_forma": 5,
         "es_club_top_local": false,
         "es_club_top_vis": false,
         "real": true
       },
       "prevision": {
-        "pts_local": 119.3,
-        "pts_visitante": 105.2,
+        "pts_local": 119.2,
+        "pts_visitante": 105.1,
         "margen": 14.1,
-        "total": 224.5,
-        "prob_local": 84.5,
-        "prob_visitante": 15.5
+        "total": 224.3,
+        "prob_local": 84.6,
+        "prob_visitante": 15.4
       }
     },
     {
@@ -3202,7 +3202,7 @@
       "hora_utc": "2026-12-30T19:45:00Z",
       "utcDate": "2026-12-30T19:45:00Z",
       "timestamp_ms": 1798659900000,
-      "minutos_restantes": -1906,
+      "minutos_restantes": -1921,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "73 - 80",
@@ -3277,7 +3277,7 @@
       "hora_utc": "2026-12-30T19:30:00Z",
       "utcDate": "2026-12-30T19:30:00Z",
       "timestamp_ms": 1798659000000,
-      "minutos_restantes": -1921,
+      "minutos_restantes": -1936,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "84 - 100",
@@ -3352,7 +3352,7 @@
       "hora_utc": "2026-12-30T19:00:00Z",
       "utcDate": "2026-12-30T19:00:00Z",
       "timestamp_ms": 1798657200000,
-      "minutos_restantes": -1951,
+      "minutos_restantes": -1966,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "72 - 74",
@@ -3427,7 +3427,7 @@
       "hora_utc": "2026-12-30T19:00:00Z",
       "utcDate": "2026-12-30T19:00:00Z",
       "timestamp_ms": 1798657200000,
-      "minutos_restantes": -1951,
+      "minutos_restantes": -1966,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "83 - 109",
@@ -3502,7 +3502,7 @@
       "hora_utc": "2026-12-30T17:30:00Z",
       "utcDate": "2026-12-30T17:30:00Z",
       "timestamp_ms": 1798651800000,
-      "minutos_restantes": -2041,
+      "minutos_restantes": -2056,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "101 - 75",
@@ -3577,7 +3577,7 @@
       "hora_utc": "2026-12-29T20:00:00Z",
       "utcDate": "2026-12-29T20:00:00Z",
       "timestamp_ms": 1798574400000,
-      "minutos_restantes": -3331,
+      "minutos_restantes": -3346,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "88 - 102",
@@ -3652,7 +3652,7 @@
       "hora_utc": "2026-12-29T19:45:00Z",
       "utcDate": "2026-12-29T19:45:00Z",
       "timestamp_ms": 1798573500000,
-      "minutos_restantes": -3346,
+      "minutos_restantes": -3361,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "88 - 76",
@@ -3727,7 +3727,7 @@
       "hora_utc": "2026-12-29T19:30:00Z",
       "utcDate": "2026-12-29T19:30:00Z",
       "timestamp_ms": 1798572600000,
-      "minutos_restantes": -3361,
+      "minutos_restantes": -3376,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "93 - 105",
@@ -3959,7 +3959,7 @@
       "hora_utc": "2026-12-29T19:00:00Z",
       "utcDate": "2026-12-29T19:00:00Z",
       "timestamp_ms": 1798570800000,
-      "minutos_restantes": -3391,
+      "minutos_restantes": -3406,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "91 - 89",
@@ -4137,7 +4137,7 @@
       "hora_utc": "2026-12-29T17:45:00Z",
       "utcDate": "2026-12-29T17:45:00Z",
       "timestamp_ms": 1798566300000,
-      "minutos_restantes": -3466,
+      "minutos_restantes": -3481,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "76 - 72",
@@ -4212,7 +4212,7 @@
       "hora_utc": "2027-01-02T17:00:00Z",
       "utcDate": "2027-01-02T17:00:00Z",
       "timestamp_ms": 1798909200000,
-      "minutos_restantes": 2249,
+      "minutos_restantes": 2234,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4280,7 +4280,7 @@
       "hora_utc": "2027-01-02T18:30:00Z",
       "utcDate": "2027-01-02T18:30:00Z",
       "timestamp_ms": 1798914600000,
-      "minutos_restantes": 2339,
+      "minutos_restantes": 2324,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4355,7 +4355,7 @@
       "hora_utc": "2027-01-02T20:00:00Z",
       "utcDate": "2027-01-02T20:00:00Z",
       "timestamp_ms": 1798920000000,
-      "minutos_restantes": 2429,
+      "minutos_restantes": 2414,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4430,7 +4430,7 @@
       "hora_utc": "2027-01-03T11:00:00Z",
       "utcDate": "2027-01-03T11:00:00Z",
       "timestamp_ms": 1798974000000,
-      "minutos_restantes": 3329,
+      "minutos_restantes": 3314,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4505,7 +4505,7 @@
       "hora_utc": "2027-01-03T11:00:00Z",
       "utcDate": "2027-01-03T11:00:00Z",
       "timestamp_ms": 1798974000000,
-      "minutos_restantes": 3329,
+      "minutos_restantes": 3314,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4580,7 +4580,7 @@
       "hora_utc": "2027-01-03T11:30:00Z",
       "utcDate": "2027-01-03T11:30:00Z",
       "timestamp_ms": 1798975800000,
-      "minutos_restantes": 3359,
+      "minutos_restantes": 3344,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -7342,14 +7342,14 @@
     "restante_inicio": 500.0
   },
   "formas_equipos": {
-    "t": "2027-01-01T03:30:53Z",
+    "t": "2027-01-01T03:45:38Z",
     "e": {
       "nba18": "L-L-L-W-W",
       "nba28": "L-L-L-W-W",
       "nba10": "L-W-L-L-L",
-      "nba25": "L-W-W-W-W",
+      "nba25": "W-W-W-W-W",
       "nba19": "L-W-W-L-W",
-      "nba14": "W-L-L-L-L",
+      "nba14": "L-L-L-L-L",
       "nba20": "L-W-W-W-L",
       "nba2": "W-W-W-W-W",
       "nba8": "W-L-W-W-W",
@@ -7369,7 +7369,7 @@
       "nba22": "L-L-L-L-W",
       "nba21": "W-L-L-W-W",
       "nba26": "L-W-L-W-L",
-      "nba13": "W-L-L-W-W",
+      "nba13": "L-L-W-W-W",
       "nba7": "W-W-W-L-W",
       "nba17": "L-W-L-L-W",
       "nba12": "W-L-L-L-L",
@@ -7550,7 +7550,7 @@
       ]
     },
     "resultados_por_liga": {
-      "NBA": 517,
+      "NBA": 519,
       "EL": 200,
       "BCL": 60,
       "ACB": 76
@@ -22184,8 +22184,8 @@
           "media": 23.6,
           "cuota": 1.08,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 15
         },
         {
           "t": "JUG",
@@ -22201,8 +22201,8 @@
           "media": 19.7,
           "cuota": 1.11,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 26
         },
         {
           "t": "JUG",
@@ -22218,8 +22218,8 @@
           "media": 21.7,
           "cuota": 1.15,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 37
         }
       ],
       "casa": "Winamax (combinada)",
@@ -22236,12 +22236,12 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "IN_PLAY",
-      "marcador": "109 - 115",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false,
+      "estado_partido": "FINISHED",
+      "marcador": "111 - 116",
+      "marcador_final": "111 - 116",
+      "finalizado": true,
+      "acertado": true,
+      "liquidada_telegram": true,
       "cuotas_reales": false,
       "solo_modelo": true,
       "arriesgada": {
@@ -22253,7 +22253,8 @@
             "jid": "nba4397014",
             "stat": "pra",
             "l": 14.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 15
           },
           {
             "mercado": "Jalen Green: Más de 14,5 puntos + rebotes + asistencias",
@@ -22261,7 +22262,8 @@
             "jid": "nba4437244",
             "stat": "pra",
             "l": 14.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 26
           },
           {
             "mercado": "Jeremiah Fears: Más de 19,5 puntos + rebotes + asistencias",
@@ -22269,11 +22271,13 @@
             "jid": "nba5144091",
             "stat": "pra",
             "l": 19.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 37
           }
         ],
         "prob": 34.1,
-        "cuota_min": 3.17
+        "cuota_min": 3.17,
+        "acertado": true
       }
     },
     {
@@ -22300,8 +22304,8 @@
           "media": 3.1,
           "cuota": 1.37,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": false,
+          "valor": 1
         }
       ],
       "casa": null,
@@ -22318,12 +22322,12 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "IN_PLAY",
-      "marcador": "109 - 115",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false,
+      "estado_partido": "FINISHED",
+      "marcador": "111 - 116",
+      "marcador_final": "111 - 116",
+      "finalizado": true,
+      "acertado": false,
+      "liquidada_telegram": true,
       "cuotas_reales": false,
       "solo_modelo": true,
       "arriesgada": {
@@ -22335,11 +22339,13 @@
             "jid": "nba4397014",
             "stat": "tri",
             "l": 2.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 1
           }
         ],
         "prob": 55.6,
-        "cuota_min": 1.94
+        "cuota_min": 1.94,
+        "acertado": false
       }
     },
     {
@@ -22366,8 +22372,8 @@
           "media": 2.9,
           "cuota": 1.08,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 3
         },
         {
           "t": "JUG",
@@ -22383,8 +22389,8 @@
           "media": 10.9,
           "cuota": 1.12,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": false,
+          "valor": 5
         },
         {
           "t": "JUG",
@@ -22400,8 +22406,8 @@
           "media": 4.0,
           "cuota": 1.12,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 6
         }
       ],
       "casa": "Winamax (combinada)",
@@ -22418,12 +22424,12 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "IN_PLAY",
-      "marcador": "112 - 109",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false,
+      "estado_partido": "FINISHED",
+      "marcador": "114 - 109",
+      "marcador_final": "114 - 109",
+      "finalizado": true,
+      "acertado": false,
+      "liquidada_telegram": true,
       "cuotas_reales": false,
       "solo_modelo": true,
       "arriesgada": {
@@ -22435,7 +22441,8 @@
             "jid": "nba6475",
             "stat": "tri",
             "l": 1.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 3
           },
           {
             "mercado": "Isaiah Hartenstein: Más de 8,5 rebotes",
@@ -22443,7 +22450,8 @@
             "jid": "nba4222252",
             "stat": "reb",
             "l": 8.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 5
           },
           {
             "mercado": "Jared McCain: Más de 2,5 triples",
@@ -22451,11 +22459,13 @@
             "jid": "nba4683778",
             "stat": "tri",
             "l": 2.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 6
           }
         ],
         "prob": 42.6,
-        "cuota_min": 2.53
+        "cuota_min": 2.53,
+        "acertado": false
       }
     },
     {
@@ -22482,8 +22492,8 @@
           "media": 23.4,
           "cuota": 1.39,
           "fecha_hora_display": "01/01 • 02:00",
-          "res": null,
-          "valor": null
+          "res": true,
+          "valor": 24
         }
       ],
       "casa": null,
@@ -22500,12 +22510,12 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "IN_PLAY",
-      "marcador": "112 - 109",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false,
+      "estado_partido": "FINISHED",
+      "marcador": "114 - 109",
+      "marcador_final": "114 - 109",
+      "finalizado": true,
+      "acertado": true,
+      "liquidada_telegram": true,
       "cuotas_reales": false,
       "solo_modelo": true,
       "arriesgada": {
@@ -22517,11 +22527,13 @@
             "jid": "nba4683778",
             "stat": "pts",
             "l": 24.5,
-            "t": "JUG"
+            "t": "JUG",
+            "valor": 24
           }
         ],
         "prob": 42.4,
-        "cuota_min": 2.55
+        "cuota_min": 2.55,
+        "acertado": false
       }
     },
     {
@@ -22559,12 +22571,15 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "IN_PLAY",
-      "marcador": "109 - 115",
-      "marcador_final": null,
-      "finalizado": false,
-      "acertado": null,
-      "liquidada_telegram": false
+      "estado_partido": "FINISHED",
+      "marcador": "111 - 116",
+      "marcador_final": "111 - 116",
+      "finalizado": true,
+      "acertado": true,
+      "liquidada_telegram": true,
+      "goles_local": 111,
+      "goles_visitante": 116,
+      "push": false
     },
     {
       "id_partido": "nba401910234",
@@ -22608,8 +22623,8 @@
       "semana_id": "2026-W53",
       "es_ht": false,
       "es_semana_actual": true,
-      "estado_partido": "HT",
-      "marcador": "71 - 52",
+      "estado_partido": "IN_PLAY",
+      "marcador": "79 - 67",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
